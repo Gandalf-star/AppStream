@@ -1,16 +1,14 @@
-import '../../config/supabase_config.dart';
-
 class SupabaseEnvironment {
   const SupabaseEnvironment._();
 
   static const String supabaseUrl = String.fromEnvironment(
     'SUPABASE_URL',
-    defaultValue: SupabaseGeneratedConfig.supabaseUrl,
+    defaultValue: '',
   );
 
   static const String supabaseAnonKey = String.fromEnvironment(
     'SUPABASE_ANON_KEY',
-    defaultValue: SupabaseGeneratedConfig.supabaseAnonKey,
+    defaultValue: '',
   );
 
   static bool get tieneConfiguracionValida {

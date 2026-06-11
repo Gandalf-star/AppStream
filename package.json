@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "node scripts/generar-configuracion-web.mjs && flutter build web --release --target=lib/main.dart --pwa-strategy none"
+    "build": "flutter build web --release --target=lib/main.dart --pwa-strategy none --dart-define=SUPABASE_URL=$SUPABASE_URL --dart-define=SUPABASE_ANON_KEY=$SUPABASE_ANON_KEY"
   }
 }
